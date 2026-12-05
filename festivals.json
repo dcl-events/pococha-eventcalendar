@@ -725,7 +725,7 @@
   "name": "Kimono MUSE 創刊号 専属モデル出演権 #3 準決勝",
   "start": "2026-12-05T18:00:00",
   "end": "2026-12-11T20:59:59",
-  "category": "エントリー期間中"
+  "category": "開催中"
  },
  {
   "id": "1001226270",
@@ -781,7 +781,7 @@
   "name": "デビューぽこトレ",
   "start": "2026-12-10T12:00:00",
   "end": "2026-12-10T23:59:59",
-  "category": "開催前"
+  "category": "エントリー期間中"
  },
  {
   "id": "1001226030",
@@ -1006,6 +1006,76 @@
   "start": "2026-12-13T12:00:00",
   "end": "2026-12-17T23:59:59",
   "category": "開催前"
+ },
+ {
+  "id": "1001226750",
+  "name": "POCO LAND 2026 Modern Generations New Stars Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226740",
+  "name": "POCO LAND 2026 Classic Generations New Stars Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226690",
+  "name": "POCO LAND 2026 Modern Generations Risings Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226680",
+  "name": "POCO LAND 2026 Classic Generations Risings Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226630",
+  "name": "POCO LAND 2026 Modern Generations Titans Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226620",
+  "name": "POCO LAND 2026 Classic Generations Titans Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226570",
+  "name": "POCO LAND 2026 Modern Generations Origins Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226560",
+  "name": "POCO LAND 2026 Classic Generations Origins Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226440",
+  "name": "POCO LAND 2026 Modern 20stars 総合ランキング Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
+ },
+ {
+  "id": "1001226430",
+  "name": "POCO LAND 2026 Classic 20stars 総合ランキング Sランク",
+  "start": "2026-12-13T12:00:00",
+  "end": "2026-12-17T23:59:59",
+  "category": "エントリー期間中"
  },
  {
   "id": "1001226360",
