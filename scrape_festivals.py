@@ -22,8 +22,9 @@ def load_cookie():
 COOKIE = load_cookie()
 
 FILTERS = {1: "開催前", 2: "エントリー期間中", 3: "開催中", 4: "開催後"}
+# 行単位で読み、行内から期間を探す（2026-12 opeが「エントリー数」「上位入賞数」列を追加→列の増減に強くする）
 ROW_RE = re.compile(
-    r'<td><a href="/festivals/(\d+)">(.*?)</a></td>\s*<td>(.*?)</td>', re.S)
+    r'<tr><td><a href="/festivals/(\d+)">(.*?)</a></td>(.*?)</tr>', re.S)
 DT_RE = re.compile(
     r'(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2}).*?〜.*?(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2})', re.S)
 MAXPAGE_RE = re.compile(r'page=(\d+)')
@@ -105,9 +106,7 @@ def main():
     while p <= 30:
         h = fetch(4, p)
         htmls4.append(h)
-        starts = [m.group(1) for m in
-                  (DT_RE.search(row) for row in re.findall(r'<td>.*?</td>', h, re.S))
-                  if m]
+        starts = [ev["start"][:10] for ev in parse(h)]
         page_all_old = bool(starts) and all(s < cutoff for s in starts)
         old_streak = old_streak + 1 if page_all_old else 0
         if old_streak >= 2:
