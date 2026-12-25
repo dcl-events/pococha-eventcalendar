@@ -1239,13 +1239,6 @@
   "category": "開催後"
  },
  {
-  "id": "1001226390",
-  "name": "デビューぽこトレ",
-  "start": "2026-12-24T12:00:00",
-  "end": "2026-12-24T23:59:59",
-  "category": "開催中"
- },
- {
   "id": "1001226110",
   "name": "熊本駅広告　ブラッククール編",
   "start": "2026-12-24T12:00:00",
@@ -1253,88 +1246,18 @@
   "category": "開催中"
  },
  {
+  "id": "1001226390",
+  "name": "デビューぽこトレ",
+  "start": "2026-12-24T12:00:00",
+  "end": "2026-12-24T23:59:59",
+  "category": "開催後"
+ },
+ {
   "id": "1001225900",
   "name": "＼リスナーももらえる！／ ポコリンミニ ワハ",
   "start": "2026-12-24T12:00:00",
   "end": "2026-12-24T23:59:59",
-  "category": "開催中"
- },
- {
-  "id": "1001225930",
-  "name": "＼みんなでお揃い！／ ライバー名入れ推し御守",
-  "start": "2026-12-25T12:00:00",
-  "end": "2026-12-25T23:59:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226970",
-  "name": "POCO LAND 2026 Modern Generations Party New Stars ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226960",
-  "name": "POCO LAND 2026 Classic Generations Party New Stars ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226930",
-  "name": "POCO LAND 2026 Modern Generations Party Risings ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226920",
-  "name": "POCO LAND 2026 Classic Generations Party Risings ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226890",
-  "name": "POCO LAND 2026 Modern Generations Party Titans ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226880",
-  "name": "POCO LAND 2026 Classic Generations Party Titans ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226850",
-  "name": "POCO LAND 2026 Modern Generations Party Origins ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226840",
-  "name": "POCO LAND 2026 Classic Generations Party Origins ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226830",
-  "name": "POCO LAND 2026 Celebration Party モダン ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226820",
-  "name": "POCO LAND 2026 Celebration Party クラシック ABCランク",
-  "start": "2026-12-25T12:30:00",
-  "end": "2026-12-25T13:44:59",
-  "category": "エントリー期間中"
+  "category": "開催後"
  },
  {
   "id": "1001226990",
@@ -1404,13 +1327,6 @@
   "name": "POCO LAND 2026 Celebration Party クラシック Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226240",
-  "name": "【ブロンズ・シルバー】はじめてのオリジナル楽曲制作",
-  "start": "2026-12-26T12:00:00",
-  "end": "2026-12-29T23:59:59",
   "category": "エントリー期間中"
  },
  {
