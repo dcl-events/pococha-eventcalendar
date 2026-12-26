@@ -1148,13 +1148,6 @@
   "category": "開催後"
  },
  {
-  "id": "1001226200",
-  "name": "Music Pococha! 〜オリジナル曲 for vocals〜",
-  "start": "2026-12-19T12:00:00",
-  "end": "2026-12-25T23:59:59",
-  "category": "開催中"
- },
- {
   "id": "1001226280",
   "name": "Music Pococha Live!! - in NAGOYA -",
   "start": "2026-12-19T12:00:00",
@@ -1166,6 +1159,13 @@
   "name": "【ブロンズ・シルバー】はじめてのオリジナル楽曲制作",
   "start": "2026-12-19T12:00:00",
   "end": "2026-12-22T23:59:59",
+  "category": "開催後"
+ },
+ {
+  "id": "1001226200",
+  "name": "Music Pococha! 〜オリジナル曲 for vocals〜",
+  "start": "2026-12-19T12:00:00",
+  "end": "2026-12-25T23:59:59",
   "category": "開催後"
  },
  {
@@ -1264,7 +1264,7 @@
   "name": "＼みんなでお揃い！／ ライバー名入れ推し御守",
   "start": "2026-12-25T12:00:00",
   "end": "2026-12-25T23:59:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226970",
@@ -1341,84 +1341,70 @@
   "name": "POCO LAND 2026 Modern Generations Party New Stars Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226980",
   "name": "POCO LAND 2026 Classic Generations Party New Stars Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226950",
   "name": "POCO LAND 2026 Modern Generations Party Risings Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226940",
   "name": "POCO LAND 2026 Classic Generations Party Risings Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226910",
   "name": "POCO LAND 2026 Modern Generations Party Titans Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226900",
   "name": "POCO LAND 2026 Classic Generations Party Titans Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226870",
   "name": "POCO LAND 2026 Modern Generations Party Origins Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226860",
   "name": "POCO LAND 2026 Classic Generations Party Origins Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226810",
   "name": "POCO LAND 2026 Celebration Party モダン Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
+  "category": "開催後"
  },
  {
   "id": "1001226800",
   "name": "POCO LAND 2026 Celebration Party クラシック Sランク",
   "start": "2026-12-25T18:15:00",
   "end": "2026-12-25T19:29:59",
-  "category": "開催中"
- },
- {
-  "id": "1001226170",
-  "name": "【オリジナル写真集】Rosé Wine ver.",
-  "start": "2026-12-26T12:00:00",
-  "end": "2026-12-30T23:59:59",
-  "category": "エントリー期間中"
- },
- {
-  "id": "1001226060",
-  "name": "いつもありがとう！あなたに感謝を伝え隊プロフィール",
-  "start": "2026-12-26T12:00:00",
-  "end": "2026-12-26T23:59:59",
-  "category": "エントリー期間中"
+  "category": "開催後"
  },
  {
   "id": "1001226020",
